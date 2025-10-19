@@ -1,5 +1,5 @@
 # feedback
-The Feedback Collection System is a simple web-based application that allows users (students/customers/employees) to submit their feedback. The system stores the feedback data locally (or in a database if extended) and can be used by administrators to review and analyze responses.
+The Feedback Collection System is a simple web-based application that allows users (students/customers/employees) to submit their feedback.
 
 🚀 Features
 
@@ -13,7 +13,7 @@ The Feedback Collection System is a simple web-based application that allows use
 
 ✅ Responsive design for mobile and desktop
 
-✅ (Optional) Local storage or backend integration
+
 
 🏗️ Project Structure
 feedback-system/
